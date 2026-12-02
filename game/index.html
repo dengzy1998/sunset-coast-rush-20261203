@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunset Coast Rush — Pseudo-3D Grand Prix Racer</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0b0e18;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+  #wrap { position: relative; width: min(1280px, 100vw); }
+  canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #241a5e;
+  }
+  #status {
+    position: absolute;
+    left: 8px;
+    bottom: 6px;
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 12px;
+    pointer-events: none;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="status" role="status" aria-live="polite">Loading…</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
